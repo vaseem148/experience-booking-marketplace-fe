@@ -52,7 +52,7 @@ Demo accounts (password `Demo@123`), also one-click buttons on the sign-in page:
 
 **Vercel**
 
-- Framework preset: Next.js · Install: `pnpm install` · Build: `pnpm build`
+- Framework preset: Next.js · [`vercel.json`](vercel.json) pins install and build to pnpm 11.3.0
 - Environment: `API_URL=https://<your-api>.onrender.com` (no trailing slash)
 - On the API set `WEB_URL=https://<your-app>.vercel.app` (Stripe return URLs) and `WEB_ORIGIN` to the same origin.
 
